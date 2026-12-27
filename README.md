@@ -7,11 +7,11 @@ I build mobile apps and AI tools that people can rely on.
 
 ## 💫 About me
 
-- 📱 I build iOS and Android features at **Procore Technologies** for people who run construction sites. I work on the Mobile Platform team, with a focus on accessibility and the design system.
-- 🛠️ Outside work I build my own projects: scam-call protection, bushfire alerts, farm tools and games.
-- 💼 Before Procore: Software Development Engineer Intern at **Truva** (2025) and DSA Teaching Assistant at **TLE Eliminators** (2023 – 2024).
-- 🎓 B.E. in Computer Science and Engineering, RV Institute of Technology and Management, Bengaluru (2021 – 2025), CGPA 9.09/10.
-- 📄 Published [Graph Theory Approach for Load Balancing in Wireless Sensor Network](https://zenodo.org/records/7844979) (Journal of Sensor Research and Technologies, 2023).
+-  I build iOS and Android features at **Procore Technologies** for people who run construction sites. I work on the Mobile Platform team, with a focus on accessibility and the design system.
+-  Outside work I build my own projects: scam-call protection, bushfire alerts, farm tools and games.
+-  Before Procore: Software Development Engineer Intern at **Truva** (2025) and DSA Teaching Assistant at **TLE Eliminators** (2023 – 2024).
+-  B.E. in Computer Science and Engineering, RV Institute of Technology and Management, Bengaluru (2021 – 2025), CGPA 9.09/10.
+-  Published [Graph Theory Approach for Load Balancing in Wireless Sensor Network](https://zenodo.org/records/7844979) (Journal of Sensor Research and Technologies, 2023).
 
 ## 🏆 Award-winning projects
 

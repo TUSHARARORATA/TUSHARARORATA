@@ -1,34 +1,82 @@
-# 💫 About Me:
-- Pre-final year CSE student pursuing a Bachelor's degree at RV Institute of Technology and Management, Bengaluru, Karnataka.<br>- Maintaining a CGPA of 9.00.<br>- ACM-ICPC Asia West Regionalist '22.<br>- Currently serving as:<br>  - Google Developer Student Club Lead<br>  - Microsoft Learn Student Ambassador.<br>- Former intern at Brainovision Solutions India Pvt. Ltd:<br>  - Contributed to data science projects.<br>  - Developed a color detection system using Python, OpenCV, and Pandas.<br>- Designed an Online Grocery Store at Vigyata Kendra:<br>  - Showcased proficiency in the MERN Stack.<br>- Published research paper titled "Graph Theory Approach for Load Balancing":<br>  - Demonstrated expertise in mathematical modeling and adjacency matrices.<br>  - Achieved a significant boost in network performance.<br>- Student Coordinator at RVITM Science Club.<br>- Engages in social initiatives:<br>  - Provides guidance to over 200 underprivileged students as a member of the NSS GreenCampus initiative in Bengaluru.
+# Hi, I'm Tushar Arora
 
+**Software Engineer (iOS and Android) at Procore Technologies, Bengaluru, India.**
+I build mobile apps and AI tools that people can rely on.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/tushar-arora-48b7b8228) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/TusharA29964215) 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A7E8C?style=flat)](https://tushararorata.github.io) [![Resume](https://img.shields.io/badge/Resume-444444?style=flat)](https://drive.google.com/file/d/1L26Uec7Of0bjF9A23kjtWT7qKR-88HhT/view?usp=sharing) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat)](https://www.linkedin.com/in/tushar-arora-sde) [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/TusharA29964215) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@TechInSecondsWithTushar) [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/TUSHARARORATA1/) [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat&logo=codechef&logoColor=white)](https://www.codechef.com/users/tushararorata) [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=black)](https://orcid.org/0009-0001-0766-8818)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=TUSHARARORATA&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=TUSHARARORATA&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=TUSHARARORATA&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## 💫 About me
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=TUSHARARORATA&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+- 📱 I build iOS and Android features at **Procore Technologies** for people who run construction sites. I work on the Mobile Platform team, with a focus on accessibility and the design system.
+- 🛠️ Outside work I build my own projects: scam-call protection, bushfire alerts, farm tools and games.
+- 💼 Before Procore: Software Development Engineer Intern at **Truva** (2025) and DSA Teaching Assistant at **TLE Eliminators** (2023 – 2024).
+- 🎓 B.E. in Computer Science and Engineering, RV Institute of Technology and Management, Bengaluru (2021 – 2025), CGPA 9.09/10.
+- 📄 Published [Graph Theory Approach for Load Balancing in Wireless Sensor Network](https://zenodo.org/records/7844979) (Journal of Sensor Research and Technologies, 2023).
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## 🏆 Award-winning projects
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=TUSHARARORATA&limit=5&theme=dark&combine_all_yearly_contributions=true)
+| Project | What it does | Award | Links |
+| --- | --- | --- | --- |
+| **Yojane Mitra** | Voice-enabled app that matches farmers to government schemes and fills in the forms | 1st Runner-Up, TiE LEAP Belagavi | [Live](https://storage.googleapis.com/yojane-mitra-app/index.html) · [Video](https://youtu.be/XivoUFee0wQ) |
+| **Kavach AI** | Stops scam phone calls while they are happening | Top Performer, Google Gemini Sprint | [Code](https://github.com/TUSHARARORATA/kavach-ai) · [Live](https://kavach-ai-3ea7mvx7oq-el.a.run.app) · [Video](https://youtu.be/vGv8EKeIVxM) |
+| **PhishRadar** | Finds lookalike domains in real time from public certificate logs | 1st Runner-Up, Confluent Streamhouse AI Day | [Code](https://github.com/TUSHARARORATA/phishradar) · [Demo](https://tushararorata.github.io/phishradar/) |
+| **FlashClear** | Turns a small shop's dead stock into cash in 24 hours | Top 3 of 800+, Bluehost AI Builder Vibeathon 2026 | [Code](https://github.com/TUSHARARORATA/flashclear) · [Video](https://youtu.be/AxWnMMHcxQs) |
 
-### 😂 Random Dev Meme
-<img src='https://memer-new.vercel.app/' style="height: 400px;"/>
+## 🚀 More personal projects
 
----
-[![](https://visitcount.itsvg.in/api?id=TUSHARARORATA&icon=0&color=0)](https://visitcount.itsvg.in)
+| Project | What it does | Links |
+| --- | --- | --- |
+| **Drill** | AI callers in crisis that trainee emergency call-takers practise with over a real phone call | [Code](https://github.com/TUSHARARORATA/drill) · [Live](https://drill-173572322328.us-central1.run.app) |
+| **PaperBridge** | Turns a photo of a paper form into an accessible form, then writes the answers back onto the page | [Code](https://github.com/TUSHARARORATA/paperbridge) · [Live](https://tushararorata.github.io/paperbridge/) |
+| **DepositBack** | AI agent that helps Indian renters get a fair security deposit refund | [Code](https://github.com/TUSHARARORATA/depositback) · [Live](https://depositback-75w3axdqqq-el.a.run.app) |
+| **Samjho** | Live class captions in 12 Indian languages, with an anonymous "I'm lost" button | [Code](https://github.com/TUSHARARORATA/samjho) |
+| **FireLine** | Real-time bushfire risk for every substation, from NASA hotspots and live wind | [Code](https://github.com/TUSHARARORATA/fireline) · [Live](https://tushararorata.github.io/fireline/) |
+| **Goodu Gunamatta** | Grades silk cocoons from one phone photo, offline | [Code](https://github.com/TUSHARARORATA/goodu-gunamatta) · [Live](https://tushararorata.github.io/goodu-gunamatta/) |
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/TusharArora) 
+See more on [my portfolio](https://tushararorata.github.io).
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🎖️ Achievements
+
+- 1st Runner-Up, HackTable Hackathon 2025 by Truva
+- Procore MVP (March 2026) and One Procore Ambassador (August 2026)
+- 3x ICPC Asia West Regionalist (2022 and 2024)
+- Semi-Finalist, Flipkart GRID 5.0 and 6.0
+- CodeChef Starters 140 (Division 2): global rank 21 of 27,232
+- LeetCode Biweekly Contest 121: global rank 178 of 26,028, with a highest rating of 1960
+- 1000+ coding problems solved
+
+## 🤝 Community
+
+- Judge, FantomCode 2026 Hackathon and IDEA Project Lab Exhibition 2026, RVITM
+- Alumni speaker, RVITM: [Do's and Don'ts for College Students](https://tushararorata.github.io/dos-and-donts-for-college-students/) (2026)
+- Earlier: Google Developer Student Club Lead, Google Cloud Arcade Facilitator and Microsoft Learn Student Ambassador
+
+## 💻 Tech stack
+
+**Languages**
+
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![Objective-C](https://img.shields.io/badge/Objective--C-438EFF?style=for-the-badge) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+
+**Mobile**
+
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white) ![UIKit](https://img.shields.io/badge/UIKit-2396F3?style=for-the-badge) ![Core Data](https://img.shields.io/badge/Core%20Data-555555?style=for-the-badge) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+
+**Web, data and cloud**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white) ![Apache Flink](https://img.shields.io/badge/Apache%20Flink-E6526F?style=for-the-badge&logo=apacheflink&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+**AI and quality**
+
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![AI agents](https://img.shields.io/badge/AI%20agents-444444?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-444444?style=for-the-badge) ![XCTest](https://img.shields.io/badge/XCTest-147EFB?style=for-the-badge&logo=xcode&logoColor=white) ![Accessibility (WCAG)](https://img.shields.io/badge/Accessibility%20%28WCAG%29-005A9C?style=for-the-badge) ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+## 📊 GitHub streak
+
+![GitHub contribution streak for TUSHARARORATA](https://streak-stats.demolab.com/?user=TUSHARARORATA&theme=radical&hide_border=false)
+
+### ✍️ Random dev quote
+
+![Random developer quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+## 💰 Support my work
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/TusharArora)
